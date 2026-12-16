@@ -1,0 +1,230 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme inline {
+  --font-sans: var(--font-manrope);
+  --font-serif: var(--font-instrument);
+  --font-heading: var(--font-instrument);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-eyebrow: var(--eyebrow);
+  --color-rule: var(--rule);
+  --color-star: var(--star);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+
+  --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* PRD §4.1 colour tokens. Light theme only in Phase 1. */
+:root {
+  --background: #eeeeeb;
+  --foreground: #1c1915;
+  --card: #ffffff;
+  --card-foreground: #1c1915;
+  --popover: #ffffff;
+  --popover-foreground: #1c1915;
+  --primary: #13574a;
+  --primary-foreground: #f5f3ee;
+  --secondary: #e4e3df;
+  --secondary-foreground: #1c1915;
+  --muted: #dededb;
+  --muted-foreground: #57514a; /* darkened from #5E5850 to hold AA on the #DEDEDB band */
+  --accent: #e4e3df;
+  --accent-foreground: #1c1915;
+  --destructive: #a3341f;
+  --border: #d6d4cf;
+  --input: #d6d4cf;
+  --ring: #13574a;
+  --eyebrow: #7b3f22;
+  --rule: #c9a27a;
+  --star: #b8762e;
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@utility container-site {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 24px;
+  @variant md {
+    padding-inline: 40px;
+  }
+  @variant lg {
+    padding-inline: 56px;
+  }
+}
+
+/* ---------- Bottle-silhouette masks (PRD §4.4) ---------- */
+@utility mask-stepped {
+  mask: url(/masks/stepped.svg) center / 100% 100% no-repeat;
+}
+@utility mask-flask {
+  mask: url(/masks/flask.svg) center / 100% 100% no-repeat;
+}
+@utility mask-bottle {
+  mask: url(/masks/bottle.svg) center / 100% 100% no-repeat;
+}
+
+/* Hero visual fades into the peach background: an ellipse on phones, the left/top/bottom edges on desktop
+   (the right edge bleeds off the screen there). */
+@utility hero-feather {
+  mask: radial-gradient(closest-side, #000 70%, transparent 100%);
+  @variant lg {
+    mask:
+      linear-gradient(to right, transparent, #000 22%) intersect,
+      linear-gradient(to bottom, transparent, #000 8%, #000 90%, transparent);
+  }
+}
+
+/* Notched card: semicircle bites on both edges at the image/body seam.
+   The seam sits just under the square image: 100cqw = card width (wrapper is the container). */
+@utility notched {
+  --notch: 11px;
+  --seam: calc(100cqw + 4px);
+  mask:
+    radial-gradient(circle var(--notch) at 0 var(--seam), #0000 98%, #000) intersect,
+    radial-gradient(circle var(--notch) at 100% var(--seam), #0000 98%, #000);
+}
+
+/* ---------- Keyframe loops (CSS: cheaper than JS, run before hydration) ---------- */
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes sway {
+  from {
+    transform: rotate(-1.5deg);
+  }
+  to {
+    transform: rotate(1.5deg);
+  }
+}
+@keyframes drip {
+  0%,
+  35% {
+    transform: translateY(0) scaleY(0.6);
+    opacity: 0;
+  }
+  45% {
+    transform: translateY(0) scaleY(1.15);
+    opacity: 1;
+  }
+  85% {
+    transform: translateY(70px) scaleY(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(90px) scaleY(1);
+    opacity: 0;
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+    filter: blur(8px);
+  }
+}
+@keyframes settle {
+  from {
+    opacity: 0.4; /* never 0: keeps the hero image an immediate LCP candidate */
+    transform: scale(0.96);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@utility animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+@utility animate-sway {
+  animation: sway 6s ease-in-out infinite alternate;
+}
+@utility animate-drip {
+  animation: drip 2.4s ease-in infinite;
+}
+@utility animate-rise {
+  animation: rise 0.8s var(--ease-luxe) both;
+}
+@utility animate-settle {
+  animation: settle 1s var(--ease-luxe) both;
+}
+@utility animate-page-in {
+  animation: fade-in 0.3s ease-out both;
+}
+@utility animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-sway,
+  .animate-drip,
+  .animate-spin-slow {
+    animation: none;
+  }
+  .animate-rise,
+  .animate-settle {
+    animation: fade-in 0.2s ease-out both;
+  }
+}

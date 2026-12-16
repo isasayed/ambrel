@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" width="700" height="700"><defs><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.09 0"/></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="softer" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="fuzz" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="22"/></filter>
+<filter id="grass" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.02 0.35" numOctaves="2" seed="9"/><feDisplacementMap in="SourceGraphic" scale="26"/></filter><linearGradient id="fl76" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a8a5a0"/><stop offset="0.5" stop-color="#8a8782"/><stop offset="1" stop-color="#c4c1bc"/></linearGradient></defs><rect width="700" height="700" fill="url(#fl76)"/><g transform="rotate(-27.85982795059681 120 240)">
+  <defs><linearGradient id="b77l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2ef"/><stop offset="1" stop-color="#c9c9c4"/></linearGradient><linearGradient id="b77k" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d6d6d"/><stop offset="0.3333333333333333" stop-color="#f1f1f1"/><stop offset="0.6666666666666666" stop-color="#a9a9a9"/><stop offset="1" stop-color="#5a5a5a"/></linearGradient><linearGradient id="b77m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5a22"/><stop offset="0.3333333333333333" stop-color="#e9cf8c"/><stop offset="0.6666666666666666" stop-color="#b8913f"/><stop offset="1" stop-color="#6a4c1a"/></linearGradient><clipPath id="b77c"><path d="M72.7,100H167.3Q175,100 175,107.7V232.3Q175,240 167.3,240H72.7Q65,240 65,232.3V107.7Q65,100 72.7,100Z"/></clipPath></defs>
+  <ellipse cx="133.2" cy="242" rx="82.5" ry="8" fill="#000" opacity=".38" filter="url(#soft)"/>
+  <rect x="106.8" y="91.6" width="26.4" height="10.4" fill="url(#b77m)"/><path d="M84.052,57.99999999999999H155.948Q167.3,57.99999999999999 167.3,69.35199999999999V80.24799999999999Q167.3,91.6 155.948,91.6H84.052Q72.7,91.6 72.7,80.24799999999999V69.35199999999999Q72.7,57.99999999999999 84.052,57.99999999999999Z" fill="url(#b77k)"/><rect x="84.052" y="62.99999999999999" width="7.568" height="23.6" fill="#fff" opacity=".3"/>
+  <path d="M72.7,100H167.3Q175,100 175,107.7V232.3Q175,240 167.3,240H72.7Q65,240 65,232.3V107.7Q65,100 72.7,100Z" fill="#f2f2ef" opacity=".35"/>
+  <g clip-path="url(#b77c)">
+    <rect x="65" y="128" width="110" height="140" fill="url(#b77l)"/>
+    <rect x="65" y="128" width="110" height="3" fill="#fff" opacity=".45"/>
+    <rect x="76" y="100" width="7.700000000000001" height="140" fill="#fff" opacity=".42"/>
+    <rect x="87" y="100" width="2.75" height="140" fill="#fff" opacity=".25"/>
+    <rect x="148.6" y="100" width="26.4" height="140" fill="#000" opacity=".2"/>
+    <rect x="65" y="231.6" width="110" height="8.4" fill="#000" opacity=".22"/>
+  </g>
+  <path d="M72.7,100H167.3Q175,100 175,107.7V232.3Q175,240 167.3,240H72.7Q65,240 65,232.3V107.7Q65,100 72.7,100Z" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+  <rect x="87" y="150.4" width="66" height="39.2" rx="3" fill="#fbfbf8" opacity=".93"/>
+     <text x="120" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.2" fill="#2a2018">Ambrel</text>
+     <rect x="102.4" y="177" width="35.2" height="1.4" fill="#2a2018" opacity=".55"/>
+     <rect x="107.9" y="181.89999999999998" width="24.2" height="1.2" fill="#2a2018" opacity=".4"/>
+</g><g transform="rotate(-13.037427968811244 330 190)">
+  <defs><linearGradient id="b78l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2ef"/><stop offset="1" stop-color="#c9c9c4"/></linearGradient><linearGradient id="b78k" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d6d6d"/><stop offset="0.3333333333333333" stop-color="#f1f1f1"/><stop offset="0.6666666666666666" stop-color="#a9a9a9"/><stop offset="1" stop-color="#5a5a5a"/></linearGradient><linearGradient id="b78m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5a22"/><stop offset="0.3333333333333333" stop-color="#e9cf8c"/><stop offset="0.6666666666666666" stop-color="#b8913f"/><stop offset="1" stop-color="#6a4c1a"/></linearGradient><clipPath id="b78c"><path d="M282.7,50H377.3Q385,50 385,57.7V182.3Q385,190 377.3,190H282.7Q275,190 275,182.3V57.7Q275,50 282.7,50Z"/></clipPath></defs>
+  <ellipse cx="343.2" cy="192" rx="82.5" ry="8" fill="#000" opacity=".38" filter="url(#soft)"/>
+  <rect x="316.8" y="41.6" width="26.4" height="10.4" fill="url(#b78m)"/><path d="M294.05199999999996,8H365.948Q377.29999999999995,8 377.29999999999995,19.351999999999997V30.248000000000005Q377.29999999999995,41.6 365.948,41.6H294.05199999999996Q282.7,41.6 282.7,30.248000000000005V19.351999999999997Q282.7,8 294.05199999999996,8Z" fill="url(#b78k)"/><rect x="294.05199999999996" y="13" width="7.568" height="23.6" fill="#fff" opacity=".3"/>
+  <path d="M282.7,50H377.3Q385,50 385,57.7V182.3Q385,190 377.3,190H282.7Q275,190 275,182.3V57.7Q275,50 282.7,50Z" fill="#f2f2ef" opacity=".35"/>
+  <g clip-path="url(#b78c)">
+    <rect x="275" y="78" width="110" height="140" fill="url(#b78l)"/>
+    <rect x="275" y="78" width="110" height="3" fill="#fff" opacity=".45"/>
+    <rect x="286" y="50" width="7.700000000000001" height="140" fill="#fff" opacity=".42"/>
+    <rect x="297" y="50" width="2.75" height="140" fill="#fff" opacity=".25"/>
+    <rect x="358.6" y="50" width="26.4" height="140" fill="#000" opacity=".2"/>
+    <rect x="275" y="181.6" width="110" height="8.4" fill="#000" opacity=".22"/>
+  </g>
+  <path d="M282.7,50H377.3Q385,50 385,57.7V182.3Q385,190 377.3,190H282.7Q275,190 275,182.3V57.7Q275,50 282.7,50Z" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+  <rect x="297" y="100.4" width="66" height="39.2" rx="3" fill="#fbfbf8" opacity=".93"/>
+     <text x="330" y="120" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.2" fill="#2a2018">Ambrel</text>
+     <rect x="312.4" y="127" width="35.2" height="1.4" fill="#2a2018" opacity=".55"/>
+     <rect x="317.9" y="131.89999999999998" width="24.2" height="1.2" fill="#2a2018" opacity=".4"/>
+</g><g transform="rotate(-27.707746350206435 560 260)">
+  <defs><linearGradient id="b79l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2ef"/><stop offset="1" stop-color="#c9c9c4"/></linearGradient><linearGradient id="b79k" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d6d6d"/><stop offset="0.3333333333333333" stop-color="#f1f1f1"/><stop offset="0.6666666666666666" stop-color="#a9a9a9"/><stop offset="1" stop-color="#5a5a5a"/></linearGradient><linearGradient id="b79m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5a22"/><stop offset="0.3333333333333333" stop-color="#e9cf8c"/><stop offset="0.6666666666666666" stop-color="#b8913f"/><stop offset="1" stop-color="#6a4c1a"/></linearGradient><clipPath id="b79c"><path d="M512.7,120H607.3Q615,120 615,127.7V252.3Q615,260 607.3,260H512.7Q505,260 505,252.3V127.7Q505,120 512.7,120Z"/></clipPath></defs>
+  <ellipse cx="573.2" cy="262" rx="82.5" ry="8" fill="#000" opacity=".38" filter="url(#soft)"/>
+  <rect x="546.8" y="111.6" width="26.4" height="10.4" fill="url(#b79m)"/><path d="M524.052,78H595.9480000000001Q607.3000000000001,78 607.3000000000001,89.352V100.24799999999999Q607.3000000000001,111.6 595.9480000000001,111.6H524.052Q512.7,111.6 512.7,100.24799999999999V89.352Q512.7,78 524.052,78Z" fill="url(#b79k)"/><rect x="524.052" y="83" width="7.568" height="23.6" fill="#fff" opacity=".3"/>
+  <path d="M512.7,120H607.3Q615,120 615,127.7V252.3Q615,260 607.3,260H512.7Q505,260 505,252.3V127.7Q505,120 512.7,120Z" fill="#f2f2ef" opacity=".35"/>
+  <g clip-path="url(#b79c)">
+    <rect x="505" y="148" width="110" height="140" fill="url(#b79l)"/>
+    <rect x="505" y="148" width="110" height="3" fill="#fff" opacity=".45"/>
+    <rect x="516" y="120" width="7.700000000000001" height="140" fill="#fff" opacity=".42"/>
+    <rect x="527" y="120" width="2.75" height="140" fill="#fff" opacity=".25"/>
+    <rect x="588.6" y="120" width="26.4" height="140" fill="#000" opacity=".2"/>
+    <rect x="505" y="251.6" width="110" height="8.4" fill="#000" opacity=".22"/>
+  </g>
+  <path d="M512.7,120H607.3Q615,120 615,127.7V252.3Q615,260 607.3,260H512.7Q505,260 505,252.3V127.7Q505,120 512.7,120Z" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+  <rect x="527" y="170.4" width="66" height="39.2" rx="3" fill="#fbfbf8" opacity=".93"/>
+     <text x="560" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.2" fill="#2a2018">Ambrel</text>
+     <rect x="542.4" y="197" width="35.2" height="1.4" fill="#2a2018" opacity=".55"/>
+     <rect x="547.9" y="201.89999999999998" width="24.2" height="1.2" fill="#2a2018" opacity=".4"/>
+</g><g transform="rotate(-9.411538180429488 90 500)">
+  <defs><linearGradient id="b80l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2ef"/><stop offset="1" stop-color="#c9c9c4"/></linearGradient><linearGradient id="b80k" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d6d6d"/><stop offset="0.3333333333333333" stop-color="#f1f1f1"/><stop offset="0.6666666666666666" stop-color="#a9a9a9"/><stop offset="1" stop-color="#5a5a5a"/></linearGradient><linearGradient id="b80m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5a22"/><stop offset="0.3333333333333333" stop-color="#e9cf8c"/><stop offset="0.6666666666666666" stop-color="#b8913f"/><stop offset="1" stop-color="#6a4c1a"/></linearGradient><clipPath id="b80c"><path d="M42.7,360H137.3Q145,360 145,367.7V492.3Q145,500 137.3,500H42.7Q35,500 35,492.3V367.7Q35,360 42.7,360Z"/></clipPath></defs>
+  <ellipse cx="103.2" cy="502" rx="82.5" ry="8" fill="#000" opacity=".38" filter="url(#soft)"/>
+  <rect x="76.8" y="351.6" width="26.4" height="10.4" fill="url(#b80m)"/><path d="M54.052,318H125.94800000000001Q137.3,318 137.3,329.352V340.24800000000005Q137.3,351.6 125.94800000000001,351.6H54.052Q42.7,351.6 42.7,340.24800000000005V329.352Q42.7,318 54.052,318Z" fill="url(#b80k)"/><rect x="54.052" y="323" width="7.568" height="23.6" fill="#fff" opacity=".3"/>
+  <path d="M42.7,360H137.3Q145,360 145,367.7V492.3Q145,500 137.3,500H42.7Q35,500 35,492.3V367.7Q35,360 42.7,360Z" fill="#f2f2ef" opacity=".35"/>
+  <g clip-path="url(#b80c)">
+    <rect x="35" y="388" width="110" height="140" fill="url(#b80l)"/>
+    <rect x="35" y="388" width="110" height="3" fill="#fff" opacity=".45"/>
+    <rect x="46" y="360" width="7.700000000000001" height="140" fill="#fff" opacity=".42"/>
+    <rect x="57" y="360" width="2.75" height="140" fill="#fff" opacity=".25"/>
+    <rect x="118.6" y="360" width="26.4" height="140" fill="#000" opacity=".2"/>
+    <rect x="35" y="491.6" width="110" height="8.4" fill="#000" opacity=".22"/>
+  </g>
+  <path d="M42.7,360H137.3Q145,360 145,367.7V492.3Q145,500 137.3,500H42.7Q35,500 35,492.3V367.7Q35,360 42.7,360Z" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+  <rect x="57" y="410.4" width="66" height="39.2" rx="3" fill="#fbfbf8" opacity=".93"/>
+     <text x="90" y="430" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.2" fill="#2a2018">Ambrel</text>
+     <rect x="72.4" y="437" width="35.2" height="1.4" fill="#2a2018" opacity=".55"/>
+     <rect x="77.9" y="441.9" width="24.2" height="1.2" fill="#2a2018" opacity=".4"/>
+</g><g transform="rotate(-13.507740208879113 590 520)">
+  <defs><linearGradient id="b81l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2ef"/><stop offset="1" stop-color="#c9c9c4"/></linearGradient><linearGradient id="b81k" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d6d6d"/><stop offset="0.3333333333333333" stop-color="#f1f1f1"/><stop offset="0.6666666666666666" stop-color="#a9a9a9"/><stop offset="1" stop-color="#5a5a5a"/></linearGradient><linearGradient id="b81m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5a22"/><stop offset="0.3333333333333333" stop-color="#e9cf8c"/><stop offset="0.6666666666666666" stop-color="#b8913f"/><stop offset="1" stop-color="#6a4c1a"/></linearGradient><clipPath id="b81c"><path d="M542.7,380H637.3Q645,380 645,387.7V512.3Q645,520 637.3,520H542.7Q535,520 535,512.3V387.7Q535,380 542.7,380Z"/></clipPath></defs>
+  <ellipse cx="603.2" cy="522" rx="82.5" ry="8" fill="#000" opacity=".38" filter="url(#soft)"/>
+  <rect x="576.8" y="371.6" width="26.4" height="10.4" fill="url(#b81m)"/><path d="M554.052,338H625.9480000000001Q637.3000000000001,338 637.3000000000001,349.352V360.24800000000005Q637.3000000000001,371.6 625.9480000000001,371.6H554.052Q542.7,371.6 542.7,360.24800000000005V349.352Q542.7,338 554.052,338Z" fill="url(#b81k)"/><rect x="554.052" y="343" width="7.568" height="23.6" fill="#fff" opacity=".3"/>
+  <path d="M542.7,380H637.3Q645,380 645,387.7V512.3Q645,520 637.3,520H542.7Q535,520 535,512.3V387.7Q535,380 542.7,380Z" fill="#f2f2ef" opacity=".35"/>
+  <g clip-path="url(#b81c)">
+    <rect x="535" y="408" width="110" height="140" fill="url(#b81l)"/>
+    <rect x="535" y="408" width="110" height="3" fill="#fff" opacity=".45"/>
+    <rect x="546" y="380" width="7.700000000000001" height="140" fill="#fff" opacity=".42"/>
+    <rect x="557" y="380" width="2.75" height="140" fill="#fff" opacity=".25"/>
+    <rect x="618.6" y="380" width="26.4" height="140" fill="#000" opacity=".2"/>
+    <rect x="535" y="511.6" width="110" height="8.4" fill="#000" opacity=".22"/>
+  </g>
+  <path d="M542.7,380H637.3Q645,380 645,387.7V512.3Q645,520 637.3,520H542.7Q535,520 535,512.3V387.7Q535,380 542.7,380Z" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+  <rect x="557" y="430.4" width="66" height="39.2" rx="3" fill="#fbfbf8" opacity=".93"/>
+     <text x="590" y="450" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.2" fill="#2a2018">Ambrel</text>
+     <rect x="572.4" y="457" width="35.2" height="1.4" fill="#2a2018" opacity=".55"/>
+     <rect x="577.9" y="461.9" width="24.2" height="1.2" fill="#2a2018" opacity=".4"/>
+</g><g transform="rotate(-24.189145320560783 200 720)">
+  <defs><linearGradient id="b82l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2ef"/><stop offset="1" stop-color="#c9c9c4"/></linearGradient><linearGradient id="b82k" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d6d6d"/><stop offset="0.3333333333333333" stop-color="#f1f1f1"/><stop offset="0.6666666666666666" stop-color="#a9a9a9"/><stop offset="1" stop-color="#5a5a5a"/></linearGradient><linearGradient id="b82m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5a22"/><stop offset="0.3333333333333333" stop-color="#e9cf8c"/><stop offset="0.6666666666666666" stop-color="#b8913f"/><stop offset="1" stop-color="#6a4c1a"/></linearGradient><clipPath id="b82c"><path d="M152.7,580H247.3Q255,580 255,587.7V712.3Q255,720 247.3,720H152.7Q145,720 145,712.3V587.7Q145,580 152.7,580Z"/></clipPath></defs>
+  <ellipse cx="213.2" cy="722" rx="82.5" ry="8" fill="#000" opacity=".38" filter="url(#soft)"/>
+  <rect x="186.8" y="571.6" width="26.4" height="10.4" fill="url(#b82m)"/><path d="M164.052,538H235.94799999999998Q247.29999999999998,538 247.29999999999998,549.352V560.248Q247.29999999999998,571.6 235.94799999999998,571.6H164.052Q152.7,571.6 152.7,560.248V549.352Q152.7,538 164.052,538Z" fill="url(#b82k)"/><rect x="164.052" y="543" width="7.568" height="23.6" fill="#fff" opacity=".3"/>
+  <path d="M152.7,580H247.3Q255,580 255,587.7V712.3Q255,720 247.3,720H152.7Q145,720 145,712.3V587.7Q145,580 152.7,580Z" fill="#f2f2ef" opacity=".35"/>
+  <g clip-path="url(#b82c)">
+    <rect x="145" y="608" width="110" height="140" fill="url(#b82l)"/>
+    <rect x="145" y="608" width="110" height="3" fill="#fff" opacity=".45"/>
+    <rect x="156" y="580" width="7.700000000000001" height="140" fill="#fff" opacity=".42"/>
+    <rect x="167" y="580" width="2.75" height="140" fill="#fff" opacity=".25"/>
+    <rect x="228.6" y="580" width="26.4" height="140" fill="#000" opacity=".2"/>
+    <rect x="145" y="711.6" width="110" height="8.4" fill="#000" opacity=".22"/>
+  </g>
+  <path d="M152.7,580H247.3Q255,580 255,587.7V712.3Q255,720 247.3,720H152.7Q145,720 145,712.3V587.7Q145,580 152.7,580Z" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+  <rect x="167" y="630.4" width="66" height="39.2" rx="3" fill="#fbfbf8" opacity=".93"/>
+     <text x="200" y="650" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.2" fill="#2a2018">Ambrel</text>
+     <rect x="182.4" y="657" width="35.2" height="1.4" fill="#2a2018" opacity=".55"/>
+     <rect x="187.9" y="661.9" width="24.2" height="1.2" fill="#2a2018" opacity=".4"/>
+</g><g transform="rotate(-20.032667252235115 480 750)">
+  <defs><linearGradient id="b83l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2ef"/><stop offset="1" stop-color="#c9c9c4"/></linearGradient><linearGradient id="b83k" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d6d6d"/><stop offset="0.3333333333333333" stop-color="#f1f1f1"/><stop offset="0.6666666666666666" stop-color="#a9a9a9"/><stop offset="1" stop-color="#5a5a5a"/></linearGradient><linearGradient id="b83m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5a22"/><stop offset="0.3333333333333333" stop-color="#e9cf8c"/><stop offset="0.6666666666666666" stop-color="#b8913f"/><stop offset="1" stop-color="#6a4c1a"/></linearGradient><clipPath id="b83c"><path d="M432.7,610H527.3Q535,610 535,617.7V742.3Q535,750 527.3,750H432.7Q425,750 425,742.3V617.7Q425,610 432.7,610Z"/></clipPath></defs>
+  <ellipse cx="493.2" cy="752" rx="82.5" ry="8" fill="#000" opacity=".38" filter="url(#soft)"/>
+  <rect x="466.8" y="601.6" width="26.4" height="10.4" fill="url(#b83m)"/><path d="M444.05199999999996,568H515.948Q527.3,568 527.3,579.352V590.248Q527.3,601.6 515.948,601.6H444.05199999999996Q432.7,601.6 432.7,590.248V579.352Q432.7,568 444.05199999999996,568Z" fill="url(#b83k)"/><rect x="444.05199999999996" y="573" width="7.568" height="23.6" fill="#fff" opacity=".3"/>
+  <path d="M432.7,610H527.3Q535,610 535,617.7V742.3Q535,750 527.3,750H432.7Q425,750 425,742.3V617.7Q425,610 432.7,610Z" fill="#f2f2ef" opacity=".35"/>
+  <g clip-path="url(#b83c)">
+    <rect x="425" y="638" width="110" height="140" fill="url(#b83l)"/>
+    <rect x="425" y="638" width="110" height="3" fill="#fff" opacity=".45"/>
+    <rect x="436" y="610" width="7.700000000000001" height="140" fill="#fff" opacity=".42"/>
+    <rect x="447" y="610" width="2.75" height="140" fill="#fff" opacity=".25"/>
+    <rect x="508.6" y="610" width="26.4" height="140" fill="#000" opacity=".2"/>
+    <rect x="425" y="741.6" width="110" height="8.4" fill="#000" opacity=".22"/>
+  </g>
+  <path d="M432.7,610H527.3Q535,610 535,617.7V742.3Q535,750 527.3,750H432.7Q425,750 425,742.3V617.7Q425,610 432.7,610Z" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+  <rect x="447" y="660.4" width="66" height="39.2" rx="3" fill="#fbfbf8" opacity=".93"/>
+     <text x="480" y="680" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.2" fill="#2a2018">Ambrel</text>
+     <rect x="462.4" y="687" width="35.2" height="1.4" fill="#2a2018" opacity=".55"/>
+     <rect x="467.9" y="691.9" width="24.2" height="1.2" fill="#2a2018" opacity=".4"/>
+</g><g transform="rotate(-28.37598746875301 330 450)">
+  <defs><linearGradient id="b84l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2ef"/><stop offset="1" stop-color="#c9c9c4"/></linearGradient><linearGradient id="b84k" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d6d6d"/><stop offset="0.3333333333333333" stop-color="#f1f1f1"/><stop offset="0.6666666666666666" stop-color="#a9a9a9"/><stop offset="1" stop-color="#5a5a5a"/></linearGradient><linearGradient id="b84m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5a22"/><stop offset="0.3333333333333333" stop-color="#e9cf8c"/><stop offset="0.6666666666666666" stop-color="#b8913f"/><stop offset="1" stop-color="#6a4c1a"/></linearGradient><clipPath id="b84c"><path d="M282.7,310H377.3Q385,310 385,317.7V442.3Q385,450 377.3,450H282.7Q275,450 275,442.3V317.7Q275,310 282.7,310Z"/></clipPath></defs>
+  <ellipse cx="343.2" cy="452" rx="82.5" ry="8" fill="#000" opacity=".38" filter="url(#soft)"/>
+  <rect x="316.8" y="301.6" width="26.4" height="10.4" fill="url(#b84m)"/><path d="M294.05199999999996,268H365.948Q377.29999999999995,268 377.29999999999995,279.352V290.24800000000005Q377.29999999999995,301.6 365.948,301.6H294.05199999999996Q282.7,301.6 282.7,290.24800000000005V279.352Q282.7,268 294.05199999999996,268Z" fill="url(#b84k)"/><rect x="294.05199999999996" y="273" width="7.568" height="23.6" fill="#fff" opacity=".3"/>
+  <path d="M282.7,310H377.3Q385,310 385,317.7V442.3Q385,450 377.3,450H282.7Q275,450 275,442.3V317.7Q275,310 282.7,310Z" fill="#f2f2ef" opacity=".35"/>
+  <g clip-path="url(#b84c)">
+    <rect x="275" y="338" width="110" height="140" fill="url(#b84l)"/>
+    <rect x="275" y="338" width="110" height="3" fill="#fff" opacity=".45"/>
+    <rect x="286" y="310" width="7.700000000000001" height="140" fill="#fff" opacity=".42"/>
+    <rect x="297" y="310" width="2.75" height="140" fill="#fff" opacity=".25"/>
+    <rect x="358.6" y="310" width="26.4" height="140" fill="#000" opacity=".2"/>
+    <rect x="275" y="441.6" width="110" height="8.4" fill="#000" opacity=".22"/>
+  </g>
+  <path d="M282.7,310H377.3Q385,310 385,317.7V442.3Q385,450 377.3,450H282.7Q275,450 275,442.3V317.7Q275,310 282.7,310Z" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+  <rect x="297" y="360.4" width="66" height="39.2" rx="3" fill="#fbfbf8" opacity=".93"/>
+     <text x="330" y="380" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.2" fill="#2a2018">Ambrel</text>
+     <rect x="312.4" y="387" width="35.2" height="1.4" fill="#2a2018" opacity=".55"/>
+     <rect x="317.9" y="391.9" width="24.2" height="1.2" fill="#2a2018" opacity=".4"/>
+</g><rect width="700" height="700" filter="url(#grain)"/></svg>
