@@ -22,7 +22,7 @@ export function Header() {
   const [searchOpen, setSearchOpen] = useState(false)
   const { scrollY } = useScroll()
   useMotionValueEvent(scrollY, "change", (v) => setCondensed(v > 40))
-  // On the home page the hero's peach background runs up behind the header until you scroll.
+  // On the home page the hero's amber glow runs up behind the header until you scroll.
   const overHero = pathname === "/" && !condensed
 
   return (
@@ -46,7 +46,7 @@ export function Header() {
                 <Link
                   href={l.href}
                   aria-current={isActive(pathname, l.href) ? "page" : undefined}
-                  className="text-[13px] uppercase tracking-[0.02em] text-foreground/75 transition-colors hover:text-foreground aria-[current=page]:text-foreground"
+                  className="text-[15px] text-foreground/75 transition-colors hover:text-foreground aria-[current=page]:text-foreground"
                 >
                   {l.label}
                 </Link>

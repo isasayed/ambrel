@@ -54,8 +54,11 @@ export default function AboutPage() {
           line2Italic="a personal signature"
           description="Ambrel creates fragrances that become part of your story. Elegant, intimate and memorable, made for the moments you want to keep."
         />
-        <Reveal className="relative mt-14 aspect-[16/9] overflow-hidden rounded-2xl bg-gradient-to-b from-[#e9e8e1] to-[#cfd6bd] md:aspect-[21/9]">
-          <Image src="/images/meadow.svg" alt="A green Ambrel bottle standing on a flowering meadow" fill preload sizes="(min-width: 1280px) 1168px, 92vw" className="object-cover object-bottom" />
+        {/* The hero bottle, feathered into the same amber glow as the home page. */}
+        <Reveal className="relative mt-14 aspect-[4/3] overflow-hidden rounded-2xl bg-[radial-gradient(ellipse_60%_80%_at_50%_50%,#f3d1ae_0%,#f1c48f_40%,rgb(217_130_28/0.3)_70%,var(--smoke)_100%)] md:aspect-[21/9]">
+          <div className="relative mx-auto h-full aspect-square [mask:radial-gradient(closest-side,#000_72%,transparent)]">
+            <Image src="/images/hero-visual.webp" alt="An Ambrel perfume bottle on a mossy branch dripping golden resin, with white blossoms, framed by a glowing orange arch" fill preload sizes="(min-width: 768px) 520px, 80vw" className="object-cover" />
+          </div>
         </Reveal>
       </section>
 

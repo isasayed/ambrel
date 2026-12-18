@@ -8,7 +8,7 @@ export function Marquee({ words = marqueeWords }: { words?: string[] }) {
     <div className="flex shrink-0 items-center">
       {[...words, ...words].map((w, i) => (
         <Fragment key={i}>
-          <span className="px-8 text-[15px] uppercase tracking-[0.04em] text-foreground/80 md:px-12 md:text-[17px]">{w}</span>
+          <span className="px-8 font-serif text-[19px] italic text-foreground/85 md:px-12 md:text-[22px]">{w}</span>
           <FlowerIcon variant={i % 3} className="size-7 shrink-0 animate-spin-slow text-foreground/70 md:size-8" />
         </Fragment>
       ))}

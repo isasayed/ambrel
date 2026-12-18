@@ -20,11 +20,11 @@ export function Collections() {
   const [golden, noir, desert] = collections
   return (
     <section id="collections" className="relative scroll-mt-24 overflow-hidden pb-24 md:pb-36">
-      {/* Bamboo with a falling drop (PRD §6.2 H5) */}
+      {/* Poured resin with a falling drop (PRD §6.2 H5) */}
       <div aria-hidden className="pointer-events-none absolute top-0 -left-16 w-[70%] max-w-[620px] -rotate-[10deg] md:-left-10">
-        <Image src="/images/decor/bamboo.svg" alt="" width={1000} height={200} className="h-auto w-full" />
+        <Image src="/images/decor/resin-drip.svg" alt="" width={1000} height={200} className="h-auto w-full" />
         <span className="absolute top-[62%] right-[1.5%] block rotate-[10deg]">
-          <span className="block h-4 w-2.5 animate-drip rounded-[50%_50%_50%_50%/35%_35%_65%_65%] bg-gradient-to-b from-white/70 to-[#b9d3cf]/80 shadow-[inset_0_0_2px_rgb(0_0_0/0.25)]" />
+          <span className="block h-4 w-2.5 animate-drip rounded-[50%_50%_50%_50%/35%_35%_65%_65%] bg-gradient-to-b from-honey to-amber shadow-[inset_0_0_2px_rgb(42_21_10/0.35)]" />
         </span>
       </div>
 
@@ -34,7 +34,7 @@ export function Collections() {
             <div className="lg:w-[150%]">
               <SectionHeading
                 align="left"
-                eyebrow="Our Collections"
+                eyebrow="Our collections"
                 line1="Discover timeless"
                 line2Italic="fragrance selections"
                 description="Explore scents created for every mood, season, and memory. Whether you love fresh florals, warm woods, or soft musks."

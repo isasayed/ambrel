@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 520" width="1920" height="520">
+  <defs>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8d896"/><stop offset=".45" stop-color="#e39a2e"/><stop offset="1" stop-color="#94420f"/>
+    </linearGradient>
+    <linearGradient id="h" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff8e8" stop-opacity=".1"/><stop offset=".5" stop-color="#fff8e8" stop-opacity=".85"/><stop offset="1" stop-color="#fff8e8" stop-opacity=".1"/>
+    </linearGradient>
+    <filter id="s" x="-5%" y="-40%" width="110%" height="200%"><feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#2a150a" flood-opacity=".2"/></filter>
+  </defs>
+  <!-- poured ribbon rising left to right; the bottle lands on it at x≈1020, y≈286 -->
+  <path filter="url(#s)" opacity=".94" fill="url(#r)" d="M-60 382C140 400 300 336 520 340S860 292 1040 272 1420 210 1600 214 1860 168 1980 160L1980 206C1860 214 1720 250 1600 256S1260 300 1060 318 700 368 520 384 160 436-60 428Z"/>
+  <path d="M40 392C240 384 380 352 560 352S900 306 1080 286 1440 228 1620 228" stroke="url(#h)" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <!-- a bead about to fall from the lower edge -->
+  <path d="M760 357c6 10 10 16 10 22a10 10 0 0 1-20 0c0-6 4-12 10-22Z" fill="#c06a18" opacity=".9"/>
+  <circle cx="1300" cy="262" r="5" fill="#fff8e8" opacity=".5"/>
+  <circle cx="1322" cy="254" r="2.6" fill="#fff8e8" opacity=".45"/>
+  <circle cx="360" cy="384" r="4" fill="#fff8e8" opacity=".4"/>
+</svg>
