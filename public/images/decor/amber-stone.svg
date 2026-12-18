@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300">
+  <defs>
+    <radialGradient id="g" cx=".42" cy=".38" r=".7">
+      <stop offset="0" stop-color="#fbe0a0"/><stop offset=".35" stop-color="#eea640"/><stop offset=".75" stop-color="#c06a18"/><stop offset="1" stop-color="#7a320b"/>
+    </radialGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#2a150a" flood-opacity=".22"/></filter>
+  </defs>
+  <path filter="url(#s)" d="M62 150c-8-62 50-112 136-118 88-6 168 34 174 104 6 72-62 128-160 132C118 272 70 214 62 150Z" fill="url(#g)"/>
+  <!-- inclusion: a winged seed caught in the resin -->
+  <g opacity=".6" fill="#4a1d06">
+    <path d="M196 170c6-30 32-52 64-56-6 30-32 52-64 56Z"/>
+    <path d="M196 170l-16 12" stroke="#4a1d06" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M112 112c18-36 60-58 104-60" stroke="#fffaf0" stroke-opacity=".75" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <circle cx="300" cy="200" r="6" fill="#fff8e8" opacity=".45"/>
+  <circle cx="318" cy="186" r="3" fill="#fff8e8" opacity=".4"/>
+</svg>

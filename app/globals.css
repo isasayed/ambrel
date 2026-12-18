@@ -3,9 +3,10 @@
 @import "shadcn/tailwind.css";
 
 @theme inline {
-  --font-sans: var(--font-manrope);
-  --font-serif: var(--font-instrument);
-  --font-heading: var(--font-instrument);
+  --font-sans: var(--font-hanken);
+  --font-serif: var(--font-fraunces);
+  --font-heading: var(--font-fraunces);
+  --font-brand: var(--font-gloock);
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -28,6 +29,10 @@
   --color-eyebrow: var(--eyebrow);
   --color-rule: var(--rule);
   --color-star: var(--star);
+  --color-honey: var(--honey);
+  --color-amber: var(--amber);
+  --color-copal: var(--copal);
+  --color-resin: var(--resin);
 
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
@@ -40,29 +45,35 @@
   --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* PRD §4.1 colour tokens. Light theme only in Phase 1. */
+/* "Light through resin": smoke-grey ground, resin-brown type, amber only as backlit glow. Light theme only. */
 :root {
-  --background: #eeeeeb;
-  --foreground: #1c1915;
-  --card: #ffffff;
-  --card-foreground: #1c1915;
-  --popover: #ffffff;
-  --popover-foreground: #1c1915;
-  --primary: #13574a;
-  --primary-foreground: #f5f3ee;
-  --secondary: #e4e3df;
-  --secondary-foreground: #1c1915;
-  --muted: #dededb;
-  --muted-foreground: #57514a; /* darkened from #5E5850 to hold AA on the #DEDEDB band */
-  --accent: #e4e3df;
-  --accent-foreground: #1c1915;
+  --smoke: #e8e4de;
+  --resin: #2a150a;
+  --honey: #f5c76a;
+  --amber: #d9821c; /* glow fields only: fails AA as text on light */
+  --copal: #8e3f10;
+
+  --background: var(--smoke);
+  --foreground: var(--resin);
+  --card: #fbfaf8;
+  --card-foreground: var(--resin);
+  --popover: #fbfaf8;
+  --popover-foreground: var(--resin);
+  --primary: var(--resin);
+  --primary-foreground: var(--honey);
+  --secondary: #ded8cf;
+  --secondary-foreground: var(--resin);
+  --muted: #ded8cf;
+  --muted-foreground: #5e4a3c;
+  --accent: #ded8cf;
+  --accent-foreground: var(--resin);
   --destructive: #a3341f;
-  --border: #d6d4cf;
-  --input: #d6d4cf;
-  --ring: #13574a;
-  --eyebrow: #7b3f22;
-  --rule: #c9a27a;
-  --star: #b8762e;
+  --border: #d5cec5;
+  --input: #d5cec5;
+  --ring: var(--copal);
+  --eyebrow: var(--copal);
+  --rule: #c89a5e;
+  --star: #b8690f;
   --radius: 0.75rem;
 }
 
@@ -76,6 +87,10 @@
   }
   body {
     @apply bg-background text-foreground antialiased;
+  }
+  /* Fraunces at full softness: rounded, poured-resin terminals. */
+  .font-serif {
+    font-variation-settings: "SOFT" 100;
   }
   button:not(:disabled),
   [role="button"]:not(:disabled) {
@@ -116,7 +131,21 @@
   mask: url(/masks/bottle.svg) center / 100% 100% no-repeat;
 }
 
-/* Hero visual fades into the peach background: an ellipse on phones, the left/top/bottom edges on desktop
+/* Light through resin: a peach core (matches the hero photo's edges) burning out through amber into smoke.
+   Centred under the copy on phones, behind the right-hand bottle on desktop. */
+@utility bg-amber-glow {
+  --glow-at: 50% 78%;
+  --glow-size: 90% 55%;
+  background:
+    radial-gradient(ellipse var(--glow-size) at var(--glow-at), #f3d1ae 0%, #f1c48f 38%, rgb(217 130 28 / 0.28) 66%, transparent 100%),
+    var(--smoke);
+  @variant lg {
+    --glow-at: 74% 50%;
+    --glow-size: 52% 78%;
+  }
+}
+
+/* Hero visual fades into the glow: an ellipse on phones, the left/top/bottom edges on desktop
    (the right edge bleeds off the screen there). */
 @utility hero-feather {
   mask: radial-gradient(closest-side, #000 70%, transparent 100%);

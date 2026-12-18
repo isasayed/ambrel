@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { LeafMark } from "@/components/brand/logo"
+import { DropMark } from "@/components/brand/logo"
 import { Button } from "@/components/ui/button"
 
 export const metadata: Metadata = { title: "Page not found" } // layout's template adds " · Ambrel"
@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Page not found" } // layout's templa
 export default function NotFound() {
   return (
     <section className="container-site flex min-h-[60vh] flex-col items-center justify-center py-24 text-center">
-      <LeafMark className="h-16 w-12 text-primary" />
+      <DropMark className="h-16 w-12 text-amber" />
       <h1 className="mt-8 font-serif text-[clamp(44px,6vw,80px)] leading-none tracking-[-0.02em]">
         This scent has <em>drifted away</em>
       </h1>

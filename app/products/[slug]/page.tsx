@@ -86,7 +86,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
             {tiers.map(([label, notes], i) => (
               <div key={label}>
                 <FlowerIcon variant={i} className="mx-auto size-10 text-eyebrow" />
-                <h3 className="mt-4 text-sm font-semibold tracking-[0.08em] uppercase">{label}</h3>
+                <h3 className="mt-4 text-sm font-semibold">{label}</h3>
                 <p className="mt-3 font-serif text-3xl italic">{notes.join(", ")}</p>
               </div>
             ))}

@@ -46,7 +46,7 @@ export function ProductView({ product: p }: { product: Product }) {
   return (
     <div ref={rootRef} className="grid gap-x-16 gap-y-8 lg:grid-cols-2 lg:grid-rows-[auto_1fr] lg:gap-y-0">
       <div className="max-lg:text-center lg:col-start-2 lg:row-start-1 lg:pt-6">
-        <Eyebrow align="left" className="capitalize max-lg:justify-center">{`${p.family} · Eau de parfum`}</Eyebrow>
+        <Eyebrow align="left" className="first-letter:uppercase max-lg:text-center">{`${p.family} · Eau de parfum`}</Eyebrow>
         <h1 className="mt-4 font-serif text-[clamp(44px,5vw,72px)] leading-none tracking-[-0.02em]">{p.name}</h1>
         <p className="mt-4 font-serif text-4xl italic" aria-live="polite">
           {formatPrice(priceFor(p, ml))}

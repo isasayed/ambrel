@@ -48,7 +48,7 @@ export const footerNav: { title: string; links: NavLink[] }[] = [
   },
 ];
 
-export const marqueeWords = ["Wood", "Calm", "Luxury", "Moment", "Organic"];
+export const marqueeWords = ["Resin", "Warmth", "Memory", "Slow-poured", "Kept"];
 
 // Every figure is a fact the site can back: counts come from the catalogue, the return window from /return-policy.
 // (The old "98% Satisfaction" and "25k+ Happy Customers" had no source for a store that hasn't launched.)

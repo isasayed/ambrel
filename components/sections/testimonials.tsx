@@ -12,7 +12,7 @@ import { BottleMask } from "@/components/brand/bottle-mask"
 import { Parallax } from "@/components/motion/parallax"
 import { easeLuxe } from "@/components/motion/reveal"
 
-const tones = ["#7a5634", "#4f6230", "#8a4a2e", "#3f5a6e", "#5e4c7a", "#5e5e34"] // all ≥ 4.5:1 with white
+const tones = ["#8e3f10", "#2a150a", "#7a4a1c", "#5e3a52", "#a0480f", "#4e3a2a"] // resin/copal/plum, all ≥ 4.5:1 with white
 const initials = (n: string) => n.split(" ").map((p) => p[0]).join("").slice(0, 2)
 
 function TestimonialCard({ t, tone }: { t: Testimonial; tone: string }) {

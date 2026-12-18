@@ -23,7 +23,7 @@ export function About() {
 
       <div className="container-site relative">
         <SectionHeading
-          eyebrow="About Us"
+          eyebrow="About us"
           line1="More than a perfume,"
           line2Italic="it is a personal signature"
           description="Ambrel creates fragrances that become part of your story. From soft morning notes to deep evening blends, every bottle is designed to feel elegant, intimate, and memorable."
@@ -48,7 +48,7 @@ export function About() {
             <BottleMask
               variant="flask"
               src="/images/about-flask.svg"
-              alt="A green Ambrel bottle among bamboo leaves"
+              alt="An amber Ambrel bottle among leaves in warm light"
               sizes="320px"
             />
           </Parallax>
@@ -59,8 +59,8 @@ export function About() {
         </div>
       </div>
 
-      <Parallax offset={30} className="pointer-events-none absolute -right-24 bottom-28 hidden w-[420px] -rotate-[18deg] md:block">
-        <Image src="/images/decor/bamboo.svg" alt="" width={1000} height={200} className="h-auto w-full" />
+      <Parallax offset={30} className="pointer-events-none absolute -right-10 bottom-20 hidden w-[300px] -rotate-[18deg] md:block lg:w-[360px]">
+        <Image src="/images/decor/amber-stone.svg" alt="" width={420} height={300} className="h-auto w-full" />
       </Parallax>
     </section>
   )

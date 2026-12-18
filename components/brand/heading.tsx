@@ -5,9 +5,8 @@ export function Eyebrow({ children, align = "center", className }: { children: R
   return (
     <p
       className={cn(
-        "flex items-center gap-2.5 text-[11px] font-medium uppercase leading-none tracking-[0.08em] text-eyebrow",
-        "before:h-px before:w-6 before:bg-rule after:h-px after:w-6 after:bg-rule",
-        align === "center" ? "justify-center" : "justify-start",
+        "text-sm font-medium leading-none text-eyebrow",
+        align === "center" ? "text-center" : "text-left",
         className
       )}
     >
@@ -31,7 +30,7 @@ export function SectionHeading({ eyebrow, line1, line2Italic, description, align
   return (
     <Reveal stagger className={cn(align === "center" ? "mx-auto text-center" : "text-left", "max-w-[680px]", className)}>
       {eyebrow && <Eyebrow align={align}>{eyebrow}</Eyebrow>}
-      <Tag className={cn(eyebrow && "mt-4", "font-serif text-[clamp(36px,4.4vw,64px)] leading-none tracking-[-0.02em] text-balance")}>
+      <Tag className={cn(eyebrow && "mt-4", "font-serif text-[clamp(36px,4.4vw,64px)] leading-[1.02] font-light tracking-[-0.025em] text-balance")}>
         {line1}
         <br />
         <em>{line2Italic}</em>

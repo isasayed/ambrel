@@ -1,8 +1,6 @@
-import Image from "next/image"
 import Link from "next/link"
 import { footerNav, site } from "@/data/site"
 import { Logo } from "@/components/brand/logo"
-import { Parallax } from "@/components/motion/parallax"
 import { Reveal } from "@/components/motion/reveal"
 
 export function Footer() {
@@ -45,14 +43,10 @@ export function Footer() {
         </Reveal>
       </div>
 
-      {/* Meadow: decorative, rises with scroll (PRD §6.2 H10). */}
-      <Parallax offset={40} className="pointer-events-none relative -mt-4 md:-mt-16">
-        <div className="relative aspect-[1920/640] min-h-[240px] w-full">
-          <Image src="/images/meadow.svg" alt="" fill sizes="100vw" className="object-cover object-top" />
-        </div>
-      </Parallax>
+      {/* Amber horizon: the hero's glow setting behind the footer bar. */}
+      <div aria-hidden className="mt-16 h-40 bg-[radial-gradient(ellipse_70%_100%_at_50%_100%,#f1c48f_0%,rgb(217_130_28/0.35)_55%,transparent_100%)] md:mt-24 md:h-56" />
 
-      <div className="relative bg-[#14240a] text-[#e8ecdf]">
+      <div className="relative bg-resin text-honey">
         <div className="container-site flex flex-col items-center justify-between gap-3 py-5 text-xs sm:flex-row">
           <p>© {new Date().getFullYear()} Ambrel. All rights reserved.</p>
           <ul className="flex gap-5">

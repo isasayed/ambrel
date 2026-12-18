@@ -13,7 +13,7 @@ export function Newsletter() {
         <div className="max-w-[560px]">
           <SectionHeading
             align="left"
-            eyebrow="Stay Connected"
+            eyebrow="Stay connected"
             line1="Stay connected to"
             line2Italic="elegance in every drop"
             description="Join our fragrance circle for exclusive launches, scent stories, early access offers, and personalized perfume recommendations."
@@ -23,7 +23,7 @@ export function Newsletter() {
         </div>
       </div>
 
-      {/* Moss rope + settling bottle. Min width keeps the scene legible on phones (cropped at the sides). */}
+      {/* Poured resin + settling bottle. Min width keeps the scene legible on phones (cropped at the sides). */}
       <motion.div
         aria-hidden
         initial="hidden"
@@ -35,7 +35,7 @@ export function Newsletter() {
           variants={{ hidden: { opacity: 0, x: -80 }, show: { opacity: 1, x: 0, transition: { duration: 1.1, ease: easeLuxe } } }}
           className="absolute inset-0"
         >
-          <Image src="/images/decor/moss-rope.svg" alt="" fill sizes="100vw" className="object-contain" />
+          <Image src="/images/decor/resin-pour.svg" alt="" fill sizes="100vw" className="object-contain" />
         </motion.div>
         <motion.div
           variants={{
