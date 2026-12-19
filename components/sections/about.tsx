@@ -4,7 +4,6 @@ import { ArrowRight } from "lucide-react"
 import { stats } from "@/data/site"
 import { Button } from "@/components/ui/button"
 import { SectionHeading } from "@/components/brand/heading"
-import { BottleMask } from "@/components/brand/bottle-mask"
 import { Parallax } from "@/components/motion/parallax"
 import { Reveal } from "@/components/motion/reveal"
 import { StatCounter } from "@/components/motion/stat-counter"
@@ -45,12 +44,16 @@ export function About() {
             <StatCounter {...s2} />
           </Reveal>
           <Parallax offset={40} className="order-1 mx-auto w-[240px] md:w-[300px] lg:order-2 lg:w-[320px]">
-            <BottleMask
-              variant="flask"
-              src="/images/about-flask.svg"
-              alt="An amber Ambrel bottle among leaves in warm light"
-              sizes="320px"
-            />
+            {/* Plain frame at the photo's own 2:3 ratio: the arch inside the photo already gives the bottle shape. */}
+            <div className="relative aspect-[2/3] overflow-hidden rounded-2xl">
+              <Image
+                src="/images/about-bottle.webp"
+                alt="A tall Ambrel bottle on a stone slab with glowing amber resin and dried pampas grass, in a warm arch of light"
+                fill
+                sizes="320px"
+                className="object-cover"
+              />
+            </div>
           </Parallax>
           <Reveal delay={0.15} className="order-3 grid grid-cols-2 gap-8 lg:-translate-y-8 lg:grid-cols-1 lg:justify-items-start lg:gap-14">
             <StatCounter {...s3} />

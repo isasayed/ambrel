@@ -23,11 +23,3 @@ export function FlowerIcon({ variant = 0, className }: { variant?: number; class
     </svg>
   )
 }
-
-export function QuoteGlyph({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 48 40" aria-hidden className={className} fill="currentColor">
-      <path d="M0 40V24C0 10 6 2 18 0l2 6C13 8 10 12 10 18h9v22H0Zm28 0V24c0-14 6-22 18-24l2 6c-7 2-10 6-10 12h9v22H28Z" />
-    </svg>
-  )
-}

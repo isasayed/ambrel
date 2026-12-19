@@ -6,7 +6,6 @@ import { About } from "@/components/sections/about"
 import { Collections } from "@/components/sections/collections"
 import { SignatureCards } from "@/components/sections/signature"
 import { BestSellers } from "@/components/sections/best-sellers"
-import { TestimonialCarousel } from "@/components/sections/testimonials"
 import { Newsletter } from "@/components/sections/newsletter"
 
 const orgJsonLd = {
@@ -41,13 +40,6 @@ export default function Home() {
       </section>
 
       <BestSellers />
-
-      <section className="overflow-hidden bg-muted pt-24 pb-28 md:pt-32 md:pb-36">
-        <div className="container-site">
-          <SectionHeading eyebrow="Testimonials" line1="Honest words," line2Italic="meaningful impressions" />
-          <TestimonialCarousel />
-        </div>
-      </section>
 
       <Newsletter />
     </>

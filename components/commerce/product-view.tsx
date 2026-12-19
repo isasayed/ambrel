@@ -12,7 +12,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Eyebrow } from "@/components/brand/heading"
 import { QtyStepper, useCart } from "./cart"
 
-/** PDP hero: masked gallery + size / quantity / add to cart (PRD §6.4). */
+/** PDP hero: gallery + size / quantity / add to cart (PRD §6.4). */
 export function ProductView({ product: p }: { product: Product }) {
   const { add } = useCart()
   const [img, setImg] = useState(0)
@@ -48,16 +48,18 @@ export function ProductView({ product: p }: { product: Product }) {
       <div className="max-lg:text-center lg:col-start-2 lg:row-start-1 lg:pt-6">
         <Eyebrow align="left" className="first-letter:uppercase max-lg:text-center">{`${p.family} · Eau de parfum`}</Eyebrow>
         <h1 className="mt-4 font-serif text-[clamp(44px,5vw,72px)] leading-none tracking-[-0.02em]">{p.name}</h1>
-        <p className="mt-4 font-serif text-4xl italic" aria-live="polite">
-          {formatPrice(priceFor(p, ml))}
+        {/* Price is shown on the Add to Cart button; this stays for screen readers so a size change is announced. */}
+        <p className="sr-only" aria-live="polite">
+          {formatPrice(priceFor(p, ml))} for {ml} ml
         </p>
       </div>
 
       <div className="flex flex-col items-center gap-6 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:flex-row-reverse lg:items-start lg:justify-end">
-        <div className="mask-flask relative aspect-[320/520] w-full max-w-[200px] overflow-hidden sm:max-w-[260px] lg:max-w-[400px]">
+        {/* Square frame = the photos' own 1:1 ratio, so the whole image shows uncropped. */}
+        <div className="relative aspect-square w-full max-w-[480px] overflow-hidden rounded-2xl lg:max-w-none lg:flex-1">
           <AnimatePresence initial={false}>
             <motion.div key={img} className="absolute inset-0" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.4 }}>
-              <Image src={p.images[img].src} alt={p.images[img].alt} fill preload={img === 0} sizes="400px" className="object-cover" />
+              <Image src={p.images[img].src} alt={p.images[img].alt} fill preload={img === 0} sizes="(min-width: 1024px) 480px, 90vw" className="object-cover" />
             </motion.div>
           </AnimatePresence>
         </div>
@@ -79,6 +81,33 @@ export function ProductView({ product: p }: { product: Product }) {
 
       <div className="lg:col-start-2 lg:row-start-2">
         <p className="max-w-[480px] text-[15px] leading-relaxed text-muted-foreground lg:mt-6 md:text-base">{p.description}</p>
+
+        {/* The notes in the first fold, in the order you smell them: top first, base last. */}
+        <div className="mt-8">
+          <h2 className="text-sm font-semibold">Notes</h2>
+          {/* Phones: one row per tier, notes comma-separated. sm and up: three columns, one note per line. */}
+          <dl className="mt-3 grid divide-y rounded-2xl border bg-card sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+            {(
+              [
+                ["Top", p.notes.top],
+                ["Heart", p.notes.heart],
+                ["Base", p.notes.base],
+              ] as const
+            ).map(([label, notes]) => (
+              <div key={label} className="flex items-baseline gap-4 px-4 py-3 sm:block sm:px-5 sm:py-4">
+                <dt className="w-11 shrink-0 text-xs font-medium text-eyebrow sm:w-auto">{label}</dt>
+                <dd className="font-serif text-base leading-snug sm:mt-1.5 sm:text-lg">
+                  {notes.map((n, i) => (
+                    <span key={n} className="sm:block">
+                      {n}
+                      {i < notes.length - 1 && <span className="sm:hidden">, </span>}
+                    </span>
+                  ))}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
 
         <div className="mt-8">
           <p id="size-label" className="text-sm font-semibold">
