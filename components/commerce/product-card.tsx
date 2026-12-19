@@ -24,7 +24,7 @@ interface ShopCardProps {
 /** Notched card with a stretched link (one tab stop) and optional quick-add (PRD §4.5). */
 export function ShopCard({ href, image, title, description, price, cta = "Shop Fragrance", quickAddSlug, sizes, className }: ShopCardProps) {
   return (
-    <article className={cn("group/card relative transition-transform duration-500 ease-(--ease-luxe) hover:-translate-y-1", className)}>
+    <article className={cn("group/card relative h-full transition-transform duration-500 ease-(--ease-luxe) hover:-translate-y-1", className)}>
       <NotchedCard image={image} sizes={sizes}>
         <div className="flex items-baseline justify-between gap-3">
           <h3 className="text-[20px] font-medium tracking-[-0.01em] md:text-[22px]">
@@ -35,7 +35,7 @@ export function ShopCard({ href, image, title, description, price, cta = "Shop F
           {price !== undefined && <span className="font-serif text-[28px] leading-none italic">{formatPrice(price)}</span>}
         </div>
         <p className="mt-2 text-[13px] leading-relaxed text-muted-foreground">{description}</p>
-        <span aria-hidden className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary">
+        <span aria-hidden className="mt-auto inline-flex items-center gap-2 self-start pt-4 text-sm font-semibold text-primary">
           {cta}
           <ArrowRight className="size-3.5 transition-transform duration-300 group-hover/card:translate-x-[3px]" />
         </span>

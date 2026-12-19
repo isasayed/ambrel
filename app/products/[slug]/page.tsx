@@ -3,7 +3,6 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { getProduct, products } from "@/data/products"
 import { site } from "@/data/site"
-import { FlowerIcon } from "@/components/brand/icons"
 import { SectionHeading } from "@/components/brand/heading"
 import { ProductView } from "@/components/commerce/product-view"
 import { ProductCard } from "@/components/commerce/product-card"
@@ -47,12 +46,6 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
     })),
   }
 
-  const tiers = [
-    ["Top", p.notes.top],
-    ["Heart", p.notes.heart],
-    ["Base", p.notes.base],
-  ] as const
-
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -78,21 +71,6 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
         </nav>
         <ProductView product={p} />
       </div>
-
-      <section className="bg-muted py-20 md:py-28">
-        <div className="container-site">
-          <SectionHeading eyebrow="The notes" line1="A story told" line2Italic="in three movements" />
-          <Reveal stagger className="mt-14 grid gap-10 text-center sm:grid-cols-3">
-            {tiers.map(([label, notes], i) => (
-              <div key={label}>
-                <FlowerIcon variant={i} className="mx-auto size-10 text-eyebrow" />
-                <h3 className="mt-4 text-sm font-semibold">{label}</h3>
-                <p className="mt-3 font-serif text-3xl italic">{notes.join(", ")}</p>
-              </div>
-            ))}
-          </Reveal>
-        </div>
-      </section>
 
       <section className="py-20 md:py-28">
         <div className="container-site">

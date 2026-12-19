@@ -1,4 +1,4 @@
-import type { Collection, NavLink, Stat, Testimonial } from "./types";
+import type { Collection, NavLink, Stat } from "./types";
 import { products } from "./products";
 
 export const site = {
@@ -68,12 +68,3 @@ export const collections: Collection[] = [
 export const signatureSlugs = ["crimson-peony", "ocean-mist", "onyx-noir"];
 // Best sellers skip anything already shown as a signature scent, so no card appears twice on the home page.
 export const bestsellerSlugs = ["amber-dusk", "noir-velvet"];
-
-export const testimonials: Testimonial[] = [
-  { quote: "Noir Velvet is the first perfume I've been stopped in the street for. It lasts from morning coffee to late dinner.", name: "Aysha Rahman", role: "Verified Buyer", rating: 5, productSlug: "noir-velvet" },
-  { quote: "Ocean Mist feels like the first day of summer. Light, clean, and somehow still unforgettable.", name: "Emma Wilson", role: "Verified Buyer", rating: 5, productSlug: "ocean-mist" },
-  { quote: "Amber Dusk is my evening ritual now. Warm without being heavy, and the bottle is a small piece of art.", name: "Daniel Okafor", role: "Verified Buyer", rating: 5, productSlug: "amber-dusk" },
-  { quote: "I wore Crimson Peony on my wedding day. Every time I smell it, I'm back there.", name: "Sofia Marín", role: "Verified Buyer", rating: 5, productSlug: "crimson-peony" },
-  { quote: "Quiet luxury is the right phrase. White Iris never shouts, but people always ask what I'm wearing.", name: "Hana Sato", role: "Verified Buyer", rating: 5, productSlug: "white-iris" },
-  { quote: "Moss & Rain smells exactly like a walk in the woods after a storm. Beautifully made.", name: "Liam Carter", role: "Verified Buyer", rating: 4, productSlug: "moss-and-rain" },
-];

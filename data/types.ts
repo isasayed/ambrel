@@ -20,15 +20,6 @@ export interface Collection {
   tagline: string;
   image: string;
 }
-
-export interface Testimonial {
-  quote: string;
-  name: string;
-  role: string;
-  rating: 1 | 2 | 3 | 4 | 5;
-  productSlug?: string;
-}
-
 export interface Stat {
   value: number;
   suffix?: string;
