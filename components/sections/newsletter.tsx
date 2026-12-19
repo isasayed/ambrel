@@ -13,9 +13,7 @@ export function Newsletter() {
         <div className="max-w-[560px]">
           <SectionHeading
             align="left"
-            eyebrow="Stay connected"
-            line1="Stay connected to"
-            line2Italic="elegance in every drop"
+            title="Stay connected to elegance in every drop"
             description="Join our fragrance circle for exclusive launches, scent stories, early access offers, and personalized perfume recommendations."
           />
           <NewsletterForm className="mt-8" />

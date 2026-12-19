@@ -102,7 +102,7 @@ export function CollectionBrowser() {
 
       {q && (
         <div className="mb-6 flex items-center gap-2 text-sm">
-          Results for <span className="font-serif text-xl italic">“{q}”</span>
+          Results for <span className="font-serif text-xl">“{q}”</span>
           <Button variant="ghost" size="icon-sm" aria-label="Clear search" onClick={() => set("q", null)}>
             <X />
           </Button>
@@ -114,7 +114,7 @@ export function CollectionBrowser() {
       ) : (
         <div className="py-20 text-center">
           <p className="font-serif text-3xl">
-            No fragrances match. <em>Try another note.</em>
+            No fragrances match. Try another note.
           </p>
           <Button size="pill" className="mt-6" onClick={() => router.replace("?", { scroll: false })}>
             Clear filters

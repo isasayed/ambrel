@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useSyncExternalStore } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { useMotionValueEvent, useScroll } from "motion/react"
@@ -15,11 +15,16 @@ import { SearchDialog } from "@/components/commerce/search-dialog"
 
 const isActive = (pathname: string, href: string) => !href.includes("#") && pathname.startsWith(href)
 
+// Shortcut hint per OS (the handler accepts both). Server snapshot = Ctrl, so hydration matches; Macs switch after.
+const noop = () => () => {}
+const useIsMac = () => useSyncExternalStore(noop, () => /Mac|iPhone|iPad/.test(navigator.userAgent), () => false)
+
 export function Header() {
   const pathname = usePathname()
   const { count, setOpen } = useCart()
   const [condensed, setCondensed] = useState(false)
   const [searchOpen, setSearchOpen] = useState(false)
+  const isMac = useIsMac()
   const { scrollY } = useScroll()
   useMotionValueEvent(scrollY, "change", (v) => setCondensed(v > 40))
   // On the home page the hero's amber glow runs up behind the header until you scroll.
@@ -96,7 +101,7 @@ export function Header() {
           >
             <Search className="size-4" />
             Search fragrance
-            <kbd className="ml-auto text-[11px] tracking-wide">⌘K</kbd>
+            <kbd className="ml-auto font-sans text-[11px] tracking-wide">{isMac ? "⌘K" : "Ctrl K"}</kbd>
           </button>
           <Button variant="ghost" size="round" className="lg:hidden" aria-label="Search" onClick={() => setSearchOpen(true)}>
             <Search className="size-5" />

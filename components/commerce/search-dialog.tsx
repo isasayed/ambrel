@@ -59,7 +59,7 @@ export function SearchDialog({ open, onOpenChange }: { open: boolean; onOpenChan
                   <span className="block font-medium">{p.name}</span>
                   <span className="block text-xs text-muted-foreground capitalize">{p.family}</span>
                 </span>
-                <span className="font-serif text-lg italic">{formatPrice(priceFor(p))}</span>
+                <span className="font-serif text-lg tabular-nums">{formatPrice(priceFor(p))}</span>
               </CommandItem>
             ))}
           </CommandGroup>

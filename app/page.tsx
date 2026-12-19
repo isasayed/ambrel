@@ -31,8 +31,7 @@ export default function Home() {
       <section className="bg-muted py-24 md:py-32">
         <div className="container-site">
           <SectionHeading
-            line1="Elegant fragrances with"
-            line2Italic="timeless essence"
+            title="Elegant fragrances with timeless essence"
             description="Our signature perfumes are crafted to stay with you beautifully, leaving a soft trail of confidence, charm, and sophistication."
           />
           <SignatureCards />

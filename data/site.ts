@@ -27,7 +27,7 @@ export const mainNav: NavLink[] = [
 
 export const footerNav: { title: string; links: NavLink[] }[] = [
   {
-    title: "Quick Links",
+    title: "Explore",
     links: [
       { label: "Home", href: "/" },
       { label: "About Us", href: "/about" },
@@ -37,7 +37,7 @@ export const footerNav: { title: string; links: NavLink[] }[] = [
     ],
   },
   {
-    title: "Utility Pages",
+    title: "Help & policies",
     links: [
       { label: "FAQ", href: "/faq" },
       { label: "Shipping Policy", href: "/shipping-policy" },

@@ -17,9 +17,7 @@ export default function CollectionsPage() {
       <section className="container-site pt-16 pb-8 md:pt-24">
         <SectionHeading
           as="h1"
-          eyebrow="Our collections"
-          line1="Every scent,"
-          line2Italic="the full collection"
+          title="Every scent, the full collection"
           description="Filter by scent family, sort by price, or search for a note you love."
           className="mb-12"
         />

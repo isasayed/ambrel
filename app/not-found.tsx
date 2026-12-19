@@ -10,7 +10,7 @@ export default function NotFound() {
     <section className="container-site flex min-h-[60vh] flex-col items-center justify-center py-24 text-center">
       <DropMark className="h-16 w-12 text-amber" />
       <h1 className="mt-8 font-serif text-[clamp(44px,6vw,80px)] leading-none tracking-[-0.02em]">
-        This scent has <em>drifted away</em>
+        This scent has drifted away
       </h1>
       <p className="mt-5 text-muted-foreground">The page you’re looking for doesn’t exist or has moved.</p>
       <Button asChild size="pill" className="mt-8">
