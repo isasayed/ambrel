@@ -2,7 +2,6 @@ import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { Eyebrow } from "@/components/brand/heading"
 
 // Load choreography is CSS (animate-rise / animate-settle) so it runs before hydration: no LCP penalty.
 const d = (ms: number) => ({ animationDelay: `${ms}ms` })
@@ -17,10 +16,7 @@ export function Hero() {
     <section className="relative isolate -mt-[73px] overflow-hidden bg-amber-glow pt-[73px] md:-mt-[89px] md:pt-[89px]">
       <div className="container-site grid items-center gap-8 pt-8 pb-16 md:gap-12 md:pt-12 lg:min-h-[720px] lg:grid-cols-2 lg:gap-6 lg:pt-10 lg:pb-20">
         <div className="relative z-10 text-center">
-          <div className="animate-rise" style={d(100)}>
-            <Eyebrow>Luxury fragrance house</Eyebrow>
-          </div>
-          <h1 className="mt-6 font-serif text-[clamp(48px,8vw,120px)] leading-[0.92] font-light tracking-[-0.035em]">
+          <h1 className="font-serif text-[clamp(48px,8vw,120px)] leading-[0.92] font-light tracking-[-0.035em]">
             <span className="block animate-rise" style={d(150)}>
               Made to stick
             </span>

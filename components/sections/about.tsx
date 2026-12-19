@@ -22,9 +22,7 @@ export function About() {
 
       <div className="container-site relative">
         <SectionHeading
-          eyebrow="About us"
-          line1="More than a perfume,"
-          line2Italic="it is a personal signature"
+          title="More than a perfume, it is a personal signature"
           description="Ambrel creates fragrances that become part of your story. From soft morning notes to deep evening blends, every bottle is designed to feel elegant, intimate, and memorable."
         />
         <Reveal delay={0.2} className="mx-auto mt-4 max-w-[560px] text-center">

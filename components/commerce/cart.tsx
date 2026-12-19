@@ -133,7 +133,7 @@ function CartDrawer() {
       <SheetContent side="right" className="w-full gap-0 bg-background sm:max-w-md">
         <SheetHeader className="border-b px-6 py-5">
           <SheetTitle className="font-serif text-3xl font-normal">
-            Your <em>cart</em>
+            Your cart
           </SheetTitle>
           <SheetDescription>{count ? `${count} item${count > 1 ? "s" : ""}` : "Nothing here yet"}</SheetDescription>
         </SheetHeader>
@@ -174,7 +174,7 @@ function CartDrawer() {
                     </div>
                     <div className="mt-auto flex items-center justify-between pt-3">
                       <QtyStepper value={l.qty} onChange={(q) => setQty(l.slug, l.ml, q)} label={p.name} />
-                      <span className="font-serif text-xl italic">{formatPrice(priceFor(p, l.ml) * l.qty)}</span>
+                      <span className="font-serif text-xl tabular-nums">{formatPrice(priceFor(p, l.ml) * l.qty)}</span>
                     </div>
                   </div>
                 </li>
@@ -187,7 +187,7 @@ function CartDrawer() {
           <SheetFooter className="gap-3 border-t px-6 py-5">
             <div className="flex items-baseline justify-between">
               <span className="text-sm">Subtotal</span>
-              <span className="font-serif text-3xl italic">{formatPrice(subtotal)}</span>
+              <span className="font-serif text-3xl tabular-nums">{formatPrice(subtotal)}</span>
             </div>
             <p className="text-xs text-muted-foreground">Online checkout isn&apos;t open yet. Your cart stays saved on this device.</p>
             <Button asChild size="pill" className="w-full">

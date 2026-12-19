@@ -13,9 +13,8 @@ export function BestSellers() {
     <section id="best-sellers" className="scroll-mt-24 py-24 md:py-36">
       <div className="container-site">
         <SectionHeading
-          line1="Bestselling fragrances,"
-          line2Italic="pure refinement"
-          description="Loved by our customers for their elegance, longevity, and unforgettable scent profiles. These are the fragrances people return to again and again."
+          title="Bestselling fragrances, pure refinement"
+          description="The scents we suggest first if you're new to Ambrel: long-lasting, easy to wear, and hard to forget."
         />
         <Reveal className="mt-14 flex flex-wrap justify-center gap-5">
           {bySlugs(bestsellerSlugs).map((p) => (

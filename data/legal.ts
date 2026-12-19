@@ -6,7 +6,6 @@ const updated = "December 15, 2026";
 export const legalPages: LegalPage[] = [
   {
     slug: "faq",
-    eyebrow: "Help",
     title: "Frequently asked questions",
     updated,
     sections: [
@@ -22,7 +21,6 @@ export const legalPages: LegalPage[] = [
   },
   {
     slug: "shipping-policy",
-    eyebrow: "Orders",
     title: "Shipping policy",
     updated,
     sections: [
@@ -33,7 +31,6 @@ export const legalPages: LegalPage[] = [
   },
   {
     slug: "return-policy",
-    eyebrow: "Orders",
     title: "Return policy",
     updated,
     sections: [
@@ -44,7 +41,6 @@ export const legalPages: LegalPage[] = [
   },
   {
     slug: "privacy-policy",
-    eyebrow: "Legal",
     title: "Privacy policy",
     updated,
     sections: [
@@ -55,7 +51,6 @@ export const legalPages: LegalPage[] = [
   },
   {
     slug: "terms",
-    eyebrow: "Legal",
     title: "Terms & conditions",
     updated,
     sections: [

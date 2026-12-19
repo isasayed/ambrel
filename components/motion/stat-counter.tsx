@@ -5,7 +5,7 @@ import { animate, useInView, useReducedMotion } from "motion/react"
 import type { Stat } from "@/data/types"
 import { cn } from "@/lib/utils"
 
-/** Italic serif number that counts up once in view. SSR renders the final value (no-JS safe). */
+/** Serif number that counts up once in view. SSR renders the final value (no-JS safe). */
 export function StatCounter({ value, suffix = "", label, className }: Stat & { className?: string }) {
   const ref = useRef<HTMLSpanElement>(null)
   const inView = useInView(ref, { once: true, amount: 0.6 })
@@ -24,7 +24,7 @@ export function StatCounter({ value, suffix = "", label, className }: Stat & { c
 
   return (
     <div className={cn("text-center", className)}>
-      <span ref={ref} className="block font-serif text-[clamp(48px,4.6vw,64px)] italic leading-none tracking-[-0.01em] tabular-nums">
+      <span ref={ref} className="block font-serif text-[clamp(48px,4.6vw,64px)] leading-none font-light tracking-[-0.01em] tabular-nums">
         {value}
         {suffix}
       </span>

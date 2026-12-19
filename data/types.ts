@@ -34,7 +34,6 @@ export interface NavLink {
 export interface LegalPage {
   slug: string;
   title: string;
-  eyebrow: string;
   updated: string;
   sections: { heading: string; body: string }[];
 }

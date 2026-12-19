@@ -9,7 +9,6 @@ import { cn, formatPrice } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
-import { Eyebrow } from "@/components/brand/heading"
 import { QtyStepper, useCart } from "./cart"
 
 /** PDP hero: gallery + size / quantity / add to cart (PRD §6.4). */
@@ -46,8 +45,8 @@ export function ProductView({ product: p }: { product: Product }) {
   return (
     <div ref={rootRef} className="grid gap-x-16 gap-y-8 lg:grid-cols-2 lg:grid-rows-[auto_1fr] lg:gap-y-0">
       <div className="max-lg:text-center lg:col-start-2 lg:row-start-1 lg:pt-6">
-        <Eyebrow align="left" className="first-letter:uppercase max-lg:text-center">{`${p.family} · Eau de parfum`}</Eyebrow>
-        <h1 className="mt-4 font-serif text-[clamp(44px,5vw,72px)] leading-none tracking-[-0.02em]">{p.name}</h1>
+        <h1 className="font-serif text-[clamp(44px,5vw,72px)] leading-none tracking-[-0.02em]">{p.name}</h1>
+        <p className="mt-3 text-muted-foreground first-letter:uppercase">{p.family} eau de parfum</p>
         {/* Price is shown on the Add to Cart button; this stays for screen readers so a size change is announced. */}
         <p className="sr-only" aria-live="polite">
           {formatPrice(priceFor(p, ml))} for {ml} ml

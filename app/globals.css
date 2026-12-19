@@ -52,6 +52,10 @@
   --honey: #f5c76a;
   --amber: #d9821c; /* glow fields only: fails AA as text on light */
   --copal: #8e3f10;
+  /* The amber glow, shared by the hero, the About banner and the footer horizon. */
+  --glow-core: #f3d1ae; /* matches the hero photo's peach edges */
+  --glow-warm: #f1c48f;
+  --glow-halo: rgb(217 130 28 / 0.3); /* --amber, faded */
 
   --background: var(--smoke);
   --foreground: var(--resin);
@@ -91,6 +95,29 @@
   /* Fraunces at full softness: rounded, poured-resin terminals. */
   .font-serif {
     font-variation-settings: "SOFT" 100;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p,
+  li,
+  dd {
+    text-wrap: pretty; /* no one-word last lines */
+  }
+  /* Browser surfaces in the palette, not the defaults. */
+  ::selection {
+    background: var(--honey);
+    color: var(--resin);
+  }
+  html {
+    caret-color: var(--copal);
+    accent-color: var(--copal);
+    scrollbar-color: var(--rule) var(--background);
+  }
+  a {
+    text-underline-offset: 0.2em;
   }
   button:not(:disabled),
   [role="button"]:not(:disabled) {
@@ -137,7 +164,7 @@
   --glow-at: 50% 78%;
   --glow-size: 90% 55%;
   background:
-    radial-gradient(ellipse var(--glow-size) at var(--glow-at), #f3d1ae 0%, #f1c48f 38%, rgb(217 130 28 / 0.28) 66%, transparent 100%),
+    radial-gradient(ellipse var(--glow-size) at var(--glow-at), var(--glow-core) 0%, var(--glow-warm) 38%, var(--glow-halo) 66%, transparent 100%),
     var(--smoke);
   @variant lg {
     --glow-at: 74% 50%;

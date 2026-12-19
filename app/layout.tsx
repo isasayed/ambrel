@@ -9,8 +9,7 @@ import "./globals.css"
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
-  axes: ["SOFT", "opsz"],
-  style: ["normal", "italic"],
+  axes: ["SOFT", "opsz"], // no italic: the site sets none (saves ~118 KB)
   subsets: ["latin"],
 })
 const hanken = Hanken_Grotesk({ variable: "--font-hanken", subsets: ["latin"] })

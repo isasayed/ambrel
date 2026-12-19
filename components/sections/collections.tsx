@@ -34,9 +34,7 @@ export function Collections() {
             <div className="lg:w-[150%]">
               <SectionHeading
                 align="left"
-                eyebrow="Our collections"
-                line1="Discover timeless"
-                line2Italic="fragrance selections"
+                title="Discover timeless fragrance selections"
                 description="Explore scents created for every mood, season, and memory. Whether you love fresh florals, warm woods, or soft musks."
               />
             </div>

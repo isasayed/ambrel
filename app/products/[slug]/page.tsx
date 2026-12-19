@@ -74,7 +74,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
 
       <section className="py-20 md:py-28">
         <div className="container-site">
-          <SectionHeading eyebrow="You may also love" line1="Kindred" line2Italic="fragrances" />
+          <SectionHeading title="Kindred fragrances" />
           <Reveal stagger className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((r) => (
               <ProductCard key={r.slug} product={r} />

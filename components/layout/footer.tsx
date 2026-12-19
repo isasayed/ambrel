@@ -28,7 +28,7 @@ export function Footer() {
             </nav>
           ))}
           <div>
-            <h2 className="text-sm font-semibold">Location</h2>
+            <h2 className="text-sm font-semibold">Find us</h2>
             <address className="mt-4 text-sm leading-relaxed text-muted-foreground not-italic">
               {site.address.map((a) => (
                 <span key={a} className="block">
@@ -44,7 +44,7 @@ export function Footer() {
       </div>
 
       {/* Amber horizon: the hero's glow setting behind the footer bar. */}
-      <div aria-hidden className="mt-16 h-40 bg-[radial-gradient(ellipse_70%_100%_at_50%_100%,#f1c48f_0%,rgb(217_130_28/0.35)_55%,transparent_100%)] md:mt-24 md:h-56" />
+      <div aria-hidden className="mt-16 h-40 bg-[radial-gradient(ellipse_70%_100%_at_50%_100%,var(--glow-warm)_0%,var(--glow-halo)_55%,transparent_100%)] md:mt-24 md:h-56" />
 
       <div className="relative bg-resin text-honey">
         <div className="container-site flex flex-col items-center justify-between gap-3 py-5 text-xs sm:flex-row">

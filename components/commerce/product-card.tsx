@@ -32,7 +32,7 @@ export function ShopCard({ href, image, title, description, price, cta = "Shop F
               {title}
             </Link>
           </h3>
-          {price !== undefined && <span className="font-serif text-[28px] leading-none italic">{formatPrice(price)}</span>}
+          {price !== undefined && <span className="font-serif text-[26px] leading-none tabular-nums">{formatPrice(price)}</span>}
         </div>
         <p className="mt-2 text-[13px] leading-relaxed text-muted-foreground">{description}</p>
         <span aria-hidden className="mt-auto inline-flex items-center gap-2 self-start pt-4 text-sm font-semibold text-primary">

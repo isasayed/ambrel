@@ -2,7 +2,6 @@ import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { getLegalPage, legalPages } from "@/data/legal"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
-import { Eyebrow } from "@/components/brand/heading"
 
 export const dynamicParams = false
 export const generateStaticParams = () => legalPages.map((p) => ({ slug: p.slug }))
@@ -23,8 +22,7 @@ export default async function LegalPage({ params }: PageProps<"/[slug]">) {
   return (
     <div className="container-site pt-16 pb-24 md:pt-24 md:pb-32">
       <header className="max-w-[68ch]">
-        <Eyebrow align="left">{page.eyebrow}</Eyebrow>
-        <h1 className="mt-4 font-serif text-[clamp(44px,5vw,72px)] leading-none tracking-[-0.02em]">{page.title}</h1>
+        <h1 className="font-serif text-[clamp(44px,5vw,72px)] leading-none tracking-[-0.02em]">{page.title}</h1>
         <p className="mt-4 text-sm text-muted-foreground">Last updated {page.updated}</p>
       </header>
 

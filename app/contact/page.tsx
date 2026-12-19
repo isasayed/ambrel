@@ -20,7 +20,7 @@ export default function ContactPage() {
   return (
     <>
       <section className="container-site pt-16 pb-24 md:pt-24 md:pb-32">
-        <SectionHeading as="h1" eyebrow="Contact" line1="We'd love to" line2Italic="hear from you" />
+        <SectionHeading as="h1" title="We'd love to hear from you" />
         <div className="mt-14 grid gap-14 lg:grid-cols-[1.4fr_1fr] lg:gap-20">
           <Reveal>
             <ContactForm />
@@ -38,7 +38,7 @@ export default function ContactPage() {
             </div>
             <div>
               <h2 className="text-sm font-semibold">Email</h2>
-              <a href={`mailto:${site.email}`} className="mt-2 block font-serif text-2xl italic hover:text-primary">
+              <a href={`mailto:${site.email}`} className="mt-2 block font-serif text-2xl hover:text-copal">
                 {site.email}
               </a>
             </div>
@@ -64,7 +64,7 @@ export default function ContactPage() {
 
       <section className="bg-muted py-20 md:py-28">
         <div className="container-site max-w-[840px]">
-          <SectionHeading eyebrow="FAQ" line1="Before you" line2Italic="ask" />
+          <SectionHeading title="Before you ask" />
           <Accordion type="single" collapsible className="mt-12 border-t border-foreground/10">
             {faq.map((f) => (
               <AccordionItem key={f.heading} value={f.heading} className="border-b border-foreground/10">

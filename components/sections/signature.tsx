@@ -22,8 +22,8 @@ export function SignatureCards() {
           <motion.li
             key={p.slug}
             variants={{
-              hidden: centre ? { opacity: 0, y: 24, filter: "blur(8px)" } : { opacity: 0, x: i === 0 ? -40 : 40 },
-              show: { opacity: 1, x: 0, y: 0, filter: "blur(0px)", transition: { duration: 0.8, ease: easeLuxe, delay: centre ? 0 : 0.35 } },
+              hidden: centre ? { opacity: 0, y: 24 } : { opacity: 0, x: i === 0 ? -40 : 40 },
+              show: { opacity: 1, x: 0, y: 0, transition: { duration: 0.8, ease: easeLuxe, delay: centre ? 0 : 0.35 } },
             }}
             className="w-[85%] shrink-0 snap-center md:w-auto"
           >
